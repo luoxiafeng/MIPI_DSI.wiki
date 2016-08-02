@@ -1,0 +1,12 @@
+1.HFP(Horizontal Front Porch)
+水平前沿
+2.HBP(Horizontal Back Porch)
+水平后沿
+3.VACT(vertical active lines )
+垂直活动线
+4.VFP(vertical front porch )
+垂直前沿
+5.VBP(vertical back porch)
+垂直后沿
+6.VSA(vertical sync)
+垂直同步
