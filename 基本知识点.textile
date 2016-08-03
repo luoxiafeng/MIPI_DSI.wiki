@@ -1,3 +1,4 @@
+一：名词解释
 1.HFP(Horizontal Front Porch)
 水平前沿
 2.HBP(Horizontal Back Porch)
@@ -10,3 +11,18 @@
 垂直后沿
 6.VSA(vertical sync)
 垂直同步
+
+
+二：MIPI联盟的MIPI DSI规范
+1、名词解释
+• DCS (DisplayCommandSet)：DCS是一个标准化的命令集，用于命令模式的显示模组。
+• DSI, CSI (DisplaySerialInterface, CameraSerialInterface
+  • DSI 定义了一个位于处理器和显示模组之间的高速串行接口。
+  • CSI 定义了一个位于处理器和摄像模组之间的高速串行接口。
+• D-PHY：提供DSI和CSI的物理层定义
+ 2、DSI分层结构
+DSI分四层，对应D-PHY、DSI、DCS规范、分层结构图如下：
+• PHY 定义了传输媒介，输入/输出电路和和时钟和信号机制。
+• Lane Management层：发送和收集数据流到每条lane。
+• Low Level Protocol层：定义了如何组帧和解析以及错误检测等。
+• Application层：描述高层编码和解析数据流。
