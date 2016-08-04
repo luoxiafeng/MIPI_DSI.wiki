@@ -1,0 +1,3 @@
+1.mipi_dsi_test_switchonoff()
+这个接口在mipi-main.c中定义。具体的代码可以直接看代码文件。
+［总结］
