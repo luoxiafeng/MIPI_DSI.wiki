@@ -28,5 +28,23 @@ DSI分四层，对应D-PHY、DSI、DCS规范、分层结构图如下：
 • Application层：描述高层编码和解析数据流。
 3.缩略词
 bpp（BitPerPixel）：表示每个像素点的bit数
-
-
+（3.1）8bpp
+R:3bit
+G:3bit
+B:2bit
+(3.2)12bpp
+R:4bit
+G:4bit
+B:4bit
+(3.3)16bpp
+R:5bit
+G:6bit
+B:5bit
+(3.4)18bpp
+R:6bit
+G:6bit
+B:6bit
+(3.5)24bpp
+R:8bit
+G:8bit
+B:8bit
