@@ -26,3 +26,7 @@ DSI分四层，对应D-PHY、DSI、DCS规范、分层结构图如下：
 • Lane Management层：发送和收集数据流到每条lane。
 • Low Level Protocol层：定义了如何组帧和解析以及错误检测等。
 • Application层：描述高层编码和解析数据流。
+3.缩略词
+bpp（BitPerPixel）：表示每个像素点的bit数
+
+
